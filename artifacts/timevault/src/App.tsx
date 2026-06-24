@@ -11,12 +11,14 @@ import Explore from "@/pages/explore";
 import Compare from "@/pages/compare";
 import CivilizationDetail from "@/pages/civilization";
 import NotFound from "@/pages/not-found";
+import { ScrollToTop } from "@/components/ScrollToTop";
 
 const queryClient = new QueryClient();
 
 function Router() {
   return (
     <div className="flex flex-col min-h-screen">
+      <ScrollToTop />
       <Navbar />
       <main className="flex-grow">
         <Switch>
