@@ -1,0 +1,170 @@
+Build a beautiful, modern website called "TimeVault – Ancient Era Explorer".
+
+The website should feel like a premium digital museum dedicated to ancient civilizations.
+
+TECH:
+
+* React
+* TypeScript
+* Responsive Design
+* Clean folder structure
+
+DATA SOURCE:
+
+Load content dynamically from these JSON files:
+
+* ancient-india.json
+* ancient-egypt.json
+* ancient-greece.json
+* ancient-rome.json
+
+Do NOT hardcode civilization information.
+
+---
+
+DESIGN STYLE
+
+The website should have a unique ancient theme.
+
+Inspiration:
+
+* Ancient libraries
+* Historical archives
+* Archaeological discoveries
+* Ancient maps
+* Stone carvings
+* Museum exhibits
+
+Color palette:
+
+* Sandstone
+* Parchment
+* Bronze
+* Gold accents
+* Dark brown
+
+The UI should feel elegant and immersive.
+
+Avoid:
+
+* Generic school-project design
+* Basic Bootstrap appearance
+* Bright modern startup colors
+
+---
+
+HOME PAGE
+
+Create a visually impressive landing page.
+
+Include:
+
+* Large hero section
+
+* Website title:
+  "TimeVault"
+
+* Subtitle:
+  "Explore the Great Civilizations of the Ancient World"
+
+* Featured civilization cards:
+
+  * Ancient India
+  * Ancient Egypt
+  * Ancient Greece
+  * Ancient Rome
+
+Each card should have:
+
+* Civilization name
+* Brief description
+* Explore button
+
+Add subtle animations and hover effects.
+
+---
+
+CIVILIZATION PAGES
+
+Create separate pages for:
+
+* Ancient India
+* Ancient Egypt
+* Ancient Greece
+* Ancient Rome
+
+Read all information directly from the JSON files.
+
+Display:
+
+* Overview
+* History
+* Religion
+* Culture
+* Architecture
+* Inventions
+
+Create attractive sections with:
+
+* Icons
+* Decorative dividers
+* Smooth animations
+
+Display Famous People as premium cards showing:
+
+* Name
+* Role
+* Achievement
+
+Display Fun Facts as expandable cards.
+
+Display FAQs as accordions.
+
+---
+
+EXPLORE PAGE
+
+Create a page where users can browse all civilizations.
+
+Features:
+
+* Search civilizations
+* Quick overview cards
+* Easy navigation
+
+---
+
+COMPARE PAGE
+
+Allow users to compare two civilizations.
+
+Compare:
+
+* Religion
+* Culture
+* Architecture
+* Inventions
+
+Use a clean side-by-side layout.
+
+---
+
+ANIMATIONS
+
+Use tasteful animations only.
+
+Examples:
+
+* Fade in sections
+* Hover effects
+* Smooth page transitions
+
+Avoid excessive effects.
+
+---
+
+FINAL GOAL
+
+The website should look like a polished portfolio project and a professional digital museum, not a student assignment.
+
+Focus heavily on visual quality, typography, spacing, and ancient-themed design.

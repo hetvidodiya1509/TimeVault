@@ -1,0 +1,105 @@
+{
+  "name": "Ancient Greece",
+  "overview": "Ancient Greece (circa 800–146 BCE) was a civilization that fundamentally shaped the modern world — giving birth to democracy, philosophy, the Olympic Games, Western literature, theatre, and the foundations of science and mathematics. Centered around the Aegean Sea and consisting of hundreds of independent city-states, Ancient Greece was not a unified empire but a constellation of competing and collaborating communities united by language, religion, and culture. Its ideas, art, and ideals spread across the known world through Alexander the Great's conquests, creating a cultural wave — Hellenism — whose influence is still felt in politics, science, arts, and everyday life today.",
+
+  "history": "Ancient Greek history spans several major periods. The Minoan and Mycenaean civilizations (3000–1100 BCE) were Greece's Bronze Age predecessors, followed by the Greek Dark Ages (1100–800 BCE) after the mysterious Bronze Age Collapse. The Archaic Period (800–480 BCE) saw the rise of city-states (poleis) like Athens, Sparta, and Corinth, the colonization of the Mediterranean, and the birth of philosophy. The Classical Period (480–323 BCE) was Greece's golden age — Athens under Pericles built the Parthenon, produced Socrates, Plato, and Aristotle, and defeated the Persian Empire in the legendary battles of Marathon, Thermopylae, and Salamis. City-states later clashed in the devastating Peloponnesian War (431–404 BCE). The Hellenistic Period (323–146 BCE) began with Alexander the Great's conquests, spreading Greek culture from Egypt to India. Greece eventually came under Roman rule in 146 BCE, though Greek culture continued to profoundly influence Rome and the world.",
+
+  "religion": "Religion was woven into every aspect of Ancient Greek life. The Greeks were polytheistic, worshipping the Twelve Olympians — a family of gods believed to reside on Mount Olympus. Zeus was king of the gods; Hera, goddess of marriage; Poseidon, god of the sea; Athena, goddess of wisdom and warfare; Apollo, god of the sun, music, and prophecy; Artemis, goddess of the hunt; Ares, god of war; Aphrodite, goddess of love; Hephaestus, god of fire and craftsmen; Hermes, messenger of the gods; Demeter, goddess of harvest; and Dionysus, god of wine and festivity. Beyond the Olympians, Greeks venerated local heroes, nymphs, and spirits. Oracles — especially the Oracle of Delphi — were consulted for divine guidance. Temples, sacrifices, festivals, and athletic games like the Olympics were all religious acts of devotion. Greek mythology, richly detailed in works by Homer and Hesiod, explained the origins of the universe, humanity, and the natural world.",
+
+  "culture": "Ancient Greek culture was vibrant, competitive, and intellectually explosive. The Greeks pioneered theatre — both comedy and tragedy — with playwrights like Sophocles, Euripides, and Aristophanes performing at festivals honoring Dionysus. The epic poems of Homer — the Iliad and the Odyssey — formed the foundation of Greek literary education and moral values. The Greeks valued the concept of 'arete' (excellence or virtue) and 'agon' (competition), which drove achievements in athletics, arts, and politics. Education, especially in Athens, emphasized philosophy, rhetoric, music, and physical training. Symposia — intellectual dinner parties — were central to the social life of Greek men. Sparta, by contrast, valued military discipline above all, training its citizens from childhood to be fearless soldiers. Greek pottery, sculpture, and painting depicted mythological scenes and daily life with remarkable naturalism and beauty. The polis (city-state) was the fundamental political and social unit, each with its own laws, customs, and patron deity.",
+
+  "architecture": "Ancient Greek architecture established the visual language of Western building design. The Greeks developed three major architectural orders — Doric (simple and sturdy), Ionic (slender with scrolled capitals), and Corinthian (ornate with leafy capitals) — all of which continue to influence architecture worldwide. The Parthenon, built atop the Acropolis of Athens between 447 and 432 BCE under the supervision of sculptor Phidias, is the most celebrated example of Doric architecture and a symbol of classical perfection. The Temple of Zeus at Olympia housed one of the Seven Wonders of the Ancient World — a colossal gold-and-ivory statue of Zeus. The Theatre of Epidaurus, built around 350 BCE, had such perfect acoustics that a whisper on stage could be heard in the back row of its 14,000-seat auditorium. Greek agoras (public squares) were the heart of civic life — markets, courts, and meeting places all in one. Colonnaded stoas, sanctuaries, and gymnasiums completed the typical Greek cityscape.",
+
+  "inventions": "Ancient Greece produced an extraordinary array of intellectual and practical innovations. Democracy was invented in Athens around 507 BCE by Cleisthenes, introducing the concept of citizens governing themselves — the bedrock of modern political systems. The Socratic Method, developed by Socrates, introduced systematic reasoning through dialogue and questioning, forming the basis of Western philosophy and scientific inquiry. Pythagoras formulated the Pythagorean theorem, foundational to geometry and mathematics. Archimedes discovered the principle of buoyancy (Archimedes' Principle), calculated pi with remarkable accuracy, and invented war machines and the Archimedes screw for moving water. Hippocrates separated medicine from superstition, establishing clinical observation and ethics — his Hippocratic Oath is still sworn by doctors today. Eratosthenes calculated the Earth's circumference with stunning accuracy around 240 BCE. Aristotle created the first systematic classification of plants, animals, and knowledge — founding biology, logic, and political science. The Greeks invented the concept of the trial jury, the theatrical stage, the lighthouse, and even an early analog computer — the Antikythera Mechanism — used to predict astronomical events.",
+
+  "famous_people": [
+    {
+      "name": "Socrates",
+      "role": "Philosopher (470–399 BCE)",
+      "achievement": "Laid the foundation for Western philosophy through the Socratic Method — a form of inquiry through questioning that exposed contradictions in accepted beliefs. He wrote nothing himself, but his ideas were preserved by his student Plato. He was tried and executed by Athens for 'corrupting the youth' and impiety, choosing death over exile to honor his principles."
+    },
+    {
+      "name": "Alexander the Great",
+      "role": "King of Macedon & Military Conqueror (356–323 BCE)",
+      "achievement": "Created one of the largest empires in ancient history — stretching from Greece across Persia, Egypt, Central Asia, and into northwestern India — all by the age of 32. A student of Aristotle, he spread Greek culture (Hellenism) across three continents and founded over 20 cities named Alexandria. He never lost a single battle in over a decade of continuous military campaigns."
+    },
+    {
+      "name": "Aristotle",
+      "role": "Philosopher & Scientist (384–322 BCE)",
+      "achievement": "One of history's greatest thinkers, he wrote foundational works on logic, biology, physics, ethics, politics, and poetics. He tutored Alexander the Great and founded the Lyceum in Athens. His systematic approach to knowledge and classification of the natural world shaped Western science and philosophy for nearly 2,000 years."
+    },
+    {
+      "name": "Plato",
+      "role": "Philosopher (428–348 BCE)",
+      "achievement": "Student of Socrates and teacher of Aristotle, he founded the Academy in Athens — one of the Western world's first institutions of higher learning. His philosophical dialogues — including The Republic — explored justice, beauty, equality, and ideal governance. His Theory of Forms profoundly shaped philosophy, theology, and mathematics."
+    },
+    {
+      "name": "Archimedes",
+      "role": "Mathematician & Inventor (287–212 BCE)",
+      "achievement": "Discovered the principle of buoyancy (reportedly shouting 'Eureka!' in his bath), calculated pi, developed methods for calculating areas and volumes, and invented war machines to defend Syracuse. He is considered one of the greatest mathematicians and scientists of antiquity."
+    },
+    {
+      "name": "Hippocrates",
+      "role": "Physician (460–370 BCE)",
+      "achievement": "Called the 'Father of Medicine,' he separated medicine from superstition and mythology, establishing clinical observation and diagnosis as the basis of medical practice. The Hippocratic Oath — a code of medical ethics attributed to him — continues to influence medical practice and oaths worldwide today."
+    },
+    {
+      "name": "Pericles",
+      "role": "Statesman & General (495–429 BCE)",
+      "achievement": "The most influential statesman of Athens' Golden Age. Under his leadership, Athens built the Parthenon, expanded democracy, and became the cultural and intellectual capital of the ancient world. He championed free speech, the arts, and civic participation, ushering in an era so significant it is called the Age of Pericles."
+    },
+    {
+      "name": "Homer",
+      "role": "Epic Poet (circa 8th century BCE)",
+      "achievement": "Author of the Iliad and the Odyssey — two of the oldest and most influential works of Western literature. These epic poems shaped Greek identity, moral values, and education for centuries. Though debate exists about whether Homer was one person or many, his works remain cornerstones of world literature studied 2,800 years later."
+    }
+  ],
+
+  "fun_facts": [
+    "The ancient Greeks invented the Olympic Games in 776 BCE as a religious festival honoring Zeus. Athletes competed naked, and wars between city-states were temporarily suspended for the duration of the games — known as the Olympic Truce.",
+    "Ancient Greek theatres were so acoustically perfect that audiences of 14,000 people could hear actors speak without any amplification — modern engineers still marvel at the Theatre of Epidaurus's design.",
+    "The word 'democracy' comes from the Greek words 'demos' (people) and 'kratos' (power) — meaning 'power of the people.' Athens introduced the world's first democratic system around 507 BCE.",
+    "Ancient Greeks believed the number 7 was sacred and connected it to the Seven Wonders of the Ancient World, two of which — the Statue of Zeus at Olympia and the Temple of Artemis at Ephesus — were Greek.",
+    "The Antikythera Mechanism, discovered in a 2,000-year-old Greek shipwreck, is considered the world's first analog computer — it could predict astronomical positions, solar and lunar eclipses, and the timing of the Olympic Games.",
+    "Sparta, unlike most ancient societies, allowed women to own property, receive physical education, and voice opinions publicly — because Spartans believed strong mothers produced stronger soldiers.",
+    "The word 'marathon' comes from the legendary run of the Greek soldier Pheidippides, who reportedly ran 40 kilometers from the Battle of Marathon to Athens in 490 BCE to announce the Greek victory over Persia — then collapsed and died.",
+    "Ancient Greeks brushed their teeth with a paste made from pumice stone, talc, alabaster, coral powder, iron rust, and ground oyster shells — mixed with honey or water for flavor.",
+    "Pythagoras and his followers believed that numbers were the essence of all reality and that mathematical ratios governed music, the cosmos, and the human soul. They reportedly kept their mathematical discoveries secret, guarded like sacred mysteries.",
+    "The word 'alphabet' itself comes from the first two letters of the Greek alphabet — Alpha (Α) and Beta (Β) — and the Greek alphabet was the first to include vowels, making it far more versatile than earlier Phoenician writing."
+  ],
+
+  "faqs": [
+    {
+      "question": "Who was the king of the Greek gods?",
+      "answer": "Zeus was considered the king of the gods in Greek mythology. He was the god of the sky, thunder, and lightning, and ruled over both gods and mortals from Mount Olympus. He was the son of Titans Cronus and Rhea, and his symbols included the thunderbolt, eagle, oak tree, and scales of justice. He was known for his many relationships with goddesses and mortal women, producing many of Greece's famous heroes and gods."
+    },
+    {
+      "question": "What was the difference between Athens and Sparta?",
+      "answer": "Athens and Sparta were the two most powerful city-states in Ancient Greece but were polar opposites in values and governance. Athens was a democracy that valued philosophy, arts, trade, and education — producing some of history's greatest thinkers. Sparta was a military oligarchy that prioritized physical strength, discipline, and warfare above all — training boys as soldiers from age 7. Their rivalry culminated in the Peloponnesian War (431–404 BCE), which Sparta ultimately won but which weakened both city-states severely."
+    },
+    {
+      "question": "What were the Ancient Greek Olympics?",
+      "answer": "The Ancient Olympic Games were a pan-Hellenic athletic and religious festival held every four years at Olympia in honor of Zeus, beginning in 776 BCE. Events included running, long jump, discus throw, javelin, wrestling, boxing, pankration (a mix of wrestling and boxing), and chariot racing. Only free-born Greek men could compete, and all participants competed in the nude. The games brought warring city-states to a temporary peace (the Olympic Truce). The modern Olympics, revived in 1896, were directly inspired by these ancient games."
+    },
+    {
+      "question": "What was Ancient Greek democracy?",
+      "answer": "Ancient Athenian democracy, established around 507 BCE by Cleisthenes, was the world's first democratic system. Male citizens (excluding women, slaves, and foreigners) could participate directly in the Assembly (Ekklesia), vote on laws, and serve in government by lottery. It was a direct democracy — not representative — meaning citizens voted on issues themselves rather than electing representatives. Though limited by modern standards, it introduced the revolutionary idea that ordinary citizens, not kings or priests, should govern themselves."
+    },
+    {
+      "question": "Who was Alexander the Great and why was he so important?",
+      "answer": "Alexander the Great (356–323 BCE) was the King of Macedon who created one of the largest empires in ancient history in just 13 years. Tutored by Aristotle, he conquered the Persian Empire, Egypt, Central Asia, and parts of India without losing a battle. He founded over 20 cities (many named Alexandria), spread Greek language and culture across three continents in a process called Hellenization, and died at just 32 years old in Babylon. His conquests fundamentally reshaped the ancient world's culture, trade, and knowledge exchange."
+    },
+    {
+      "question": "What language did Ancient Greeks speak?",
+      "answer": "Ancient Greeks spoke Ancient Greek, which had several regional dialects including Attic (spoken in Athens), Doric (spoken in Sparta and Corinth), Ionic, and Aeolic. The Attic dialect became the dominant literary and intellectual language. After Alexander's conquests, a simplified form called Koine Greek became the common lingua franca of the Hellenistic world and was the language in which the New Testament of the Bible was written. Modern Greek evolved directly from these ancient forms."
+    },
+    {
+      "question": "Why did Ancient Greece fall?",
+      "answer": "Ancient Greece did not fall in a single dramatic event but declined gradually. The Peloponnesian War (431–404 BCE) between Athens and Sparta exhausted both city-states economically and militarily. Philip II of Macedon then unified the fragmented city-states under Macedonian rule. After Alexander the Great's death in 323 BCE, his empire was divided among warring generals. Rome finally conquered Greece in 146 BCE after defeating the Macedonians and dissolving the Greek city-states. However, Greek culture was so deeply admired by Rome that it profoundly shaped Roman civilization and, through it, the entire Western world."
+    },
+    {
+      "question": "What is the Socratic Method?",
+      "answer": "The Socratic Method is a form of philosophical inquiry developed by Socrates (470–399 BCE). It involves asking a series of probing questions to stimulate critical thinking and expose contradictions in a person's beliefs, gradually leading them toward greater clarity and truth. Rather than lecturing, Socrates engaged people in dialogue, claiming he himself knew nothing and sought knowledge through conversation. This method forms the basis of Western philosophy, legal reasoning, and modern education — and is still widely used in law schools and universities today."
+    }
+  ]
+}

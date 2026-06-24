@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "TimeVault – Ancient Era Explorer"
+version = "1.0.0"
+id = "artifacts/timevault"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21915
+
+[services.development]
+run = "pnpm --filter @workspace/timevault run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/timevault", "run", "build" ]
+publicDir = "artifacts/timevault/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21915"
+BASE_PATH = "/"
