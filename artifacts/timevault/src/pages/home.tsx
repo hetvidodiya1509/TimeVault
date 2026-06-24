@@ -37,7 +37,7 @@ export default function Home() {
         {/* Hero content */}
         <div className="relative z-20 text-center px-4 max-w-4xl mx-auto">
           {/* Manuscript border frame around hero content */}
-          <div className="relative inline-block mb-4 px-12 py-10 manuscript-border">
+          <div className="relative block w-full mb-4 px-8 sm:px-12 py-10 manuscript-border overflow-hidden">
             <CornerOrnaments size="sm" opacity="opacity-60" />
             <motion.p
               initial={{ opacity: 0 }}
@@ -51,7 +51,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="text-7xl md:text-9xl font-serif text-primary drop-shadow-[0_0_40px_rgba(184,134,11,0.3)] uppercase tracking-[0.2em]"
+              className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif text-primary drop-shadow-[0_0_40px_rgba(184,134,11,0.3)] uppercase tracking-[0.15em] sm:tracking-[0.2em]"
             >
               TimeVault
             </motion.h1>
