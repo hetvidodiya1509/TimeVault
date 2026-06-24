@@ -6,6 +6,7 @@ export function Navbar() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/explore", label: "Explore" },
+    { href: "/legends", label: "Legends" },
     { href: "/compare", label: "Compare" },
   ];
 
