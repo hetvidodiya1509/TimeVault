@@ -54,20 +54,20 @@ function genFigureQuestions(): Question[] {
   const qs: Question[] = [];
 
   for (const person of allPeople) {
-    // Q1: Which civilization did this figure belong to?
+    // Q1: Which civilization? — person name is explicit in question
     const civOptions = shuffle([person.civilization, ...otherCivs(person.civilization)]);
     qs.push({
-      text: `Which ancient civilization did ${person.name} belong to?`,
+      text: `${person.name} was a historical figure of which ancient civilization?`,
       options: civOptions,
       correctIndex: civOptions.indexOf(person.civilization),
       category: "Figures",
     });
 
-    // Q2: Which figure held this role?
+    // Q2: Which figure? — civilization name now explicit in question
     const wrongNames = shuffle(names.filter((n) => n !== person.name)).slice(0, 3);
     const nameOptions = shuffle([person.name, ...wrongNames]);
     qs.push({
-      text: `"${person.role}" — which historical figure held this position?`,
+      text: `In ${person.civilization}, which historical figure held the role of "${person.role}"?`,
       options: nameOptions,
       correctIndex: nameOptions.indexOf(person.name),
       category: "Figures",
@@ -79,9 +79,10 @@ function genFigureQuestions(): Question[] {
 
 function genInnovationQuestions(): Question[] {
   const qs: Question[] = [];
+  const byCiv = (civ: string) => innovations.filter((i) => i.civilization === civ);
 
+  // Q type A: Given an innovation, which civilization developed it?
   for (const inv of innovations) {
-    // Q: Which civilization developed this innovation?
     const civOptions = shuffle([inv.civilization, ...otherCivs(inv.civilization)]);
     qs.push({
       text: `Which ancient civilization is credited with developing "${inv.name}"?`,
@@ -89,6 +90,24 @@ function genInnovationQuestions(): Question[] {
       correctIndex: civOptions.indexOf(inv.civilization),
       category: "Innovations",
     });
+  }
+
+  // Q type B (reverse): Given a civilization, which innovation belongs to it?
+  // Correct = one of that civ's innovations; wrong = one from each other civ
+  for (const civ of CIVS) {
+    const civInnovations = shuffle(byCiv(civ));
+    const wrongPool = CIVS.filter((c) => c !== civ).map(
+      (c) => shuffle(byCiv(c))[0].name
+    );
+    for (const inv of civInnovations.slice(0, 2)) {
+      const nameOptions = shuffle([inv.name, ...wrongPool]);
+      qs.push({
+        text: `Which of these innovations is associated with ${civ}?`,
+        options: nameOptions,
+        correctIndex: nameOptions.indexOf(inv.name),
+        category: "Innovations",
+      });
+    }
   }
 
   return qs;
@@ -99,10 +118,10 @@ function genFAQQuestions(): Question[] {
 
   for (const civ of civilizationsData) {
     for (const faq of civ.faqs) {
-      // Q: This question belongs to which civilization's archive?
+      // Q: Which civilization's historical record addresses this question?
       const civOptions = shuffle([civ.name, ...otherCivs(civ.name)]);
       qs.push({
-        text: `"${faq.question}" — this question belongs to the archive of which ancient civilization?`,
+        text: `In the historical records of which ancient civilization does the question "${faq.question}" appear?`,
         options: civOptions,
         correctIndex: civOptions.indexOf(civ.name),
         category: "Lore",
