@@ -7,6 +7,7 @@ export function Navbar() {
     { href: "/", label: "Home" },
     { href: "/explore", label: "Explore" },
     { href: "/legends", label: "Legends" },
+    { href: "/innovations", label: "Innovations" },
     { href: "/compare", label: "Compare" },
   ];
 

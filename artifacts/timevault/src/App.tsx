@@ -11,6 +11,7 @@ import Explore from "@/pages/explore";
 import Compare from "@/pages/compare";
 import CivilizationDetail from "@/pages/civilization";
 import Legends from "@/pages/legends";
+import Innovations from "@/pages/innovations";
 import NotFound from "@/pages/not-found";
 import { ScrollToTop } from "@/components/ScrollToTop";
 
@@ -28,6 +29,7 @@ function Router() {
           <Route path="/compare" component={Compare} />
           <Route path="/civilization/:name" component={CivilizationDetail} />
           <Route path="/legends" component={Legends} />
+          <Route path="/innovations" component={Innovations} />
           <Route component={NotFound} />
         </Switch>
       </main>
