@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CornerOrnaments } from "@/components/ui/CornerOrnaments";
+import { MandalaBg } from "@/components/ui/MandalaBg";
 import {
   PyramidSilhouette,
   TempleColumnsSilhouette,
@@ -16,7 +17,10 @@ export default function Home() {
     <div className="min-h-screen flex flex-col">
       {/* Hero Section */}
       <section className="relative h-[90vh] flex items-center justify-center overflow-hidden">
-        {/* Layered background gradients */}
+        {/* Mandala artwork layer — below silhouettes and content */}
+        <MandalaBg />
+
+        {/* Layered background gradients — on top of mandalas */}
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background z-10" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_40%,rgba(184,134,11,0.06),transparent)] z-10" />
 
